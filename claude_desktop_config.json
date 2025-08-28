@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snowflake": {
+      "command": "/Users/regal/.pyenv/shims/python3",
+      "args": ["/Users/regal/Projects/mcp-snowflake-service/server.py"]
+    }
+  }
+}
